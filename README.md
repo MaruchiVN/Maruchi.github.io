@@ -1,4 +1,37 @@
-# Project
+# Portfolio Nguyễn Đức Anh / Maruchi_VN
+
+Bản sửa nội dung cho hướng User Acquisition, dự án FinalGate và hoạt động CLB PAYT.
+
+## Xem và tự sửa
+
+- Mở `index.html` bằng trình duyệt để xem nhanh. Kiểu dáng, biểu tượng và hiệu ứng chạy từ tệp cục bộ; không cần CDN để xem portfolio. Các liên kết bên ngoài và tính năng chat vẫn cần mạng.
+- Sửa giới thiệu, kỹ năng, liên hệ, dự án tại **`data/portfolio.js`**. Lưu tệp rồi tải lại trang (Ctrl+F5).
+- Không cần chạy backend hoặc cài thêm thư viện để chỉnh nội dung portfolio.
+- Ảnh minh họa FinalGate được lấy nguyên ảnh từ PDF người dùng cung cấp, tại `assets/finalgate/finalgate-overview.png`. Đây là minh họa sản phẩm đang xây dựng MVP.
+- Bản sửa nằm trên nhánh `portfolio-content-update`. Chỉnh trên máy chưa làm thay đổi website GitHub Pages đang công khai.
+
+## Thêm poster, ảnh và video PAYT
+
+1. Chép các tệp thật vào `assets/payt/`. Đặt tên không dấu, ví dụ `poster-payt.jpg`, `meeting-01.jpg`, `meeting.mp4`.
+2. Trong `data/portfolio.js`, tìm dự án có `id: 'payt'` và thay `media: []` bằng danh sách tư liệu. Mẫu ảnh và video có ở cuối tệp.
+3. Ghi tiêu đề, mô tả ảnh và đúng phần mình thực hiện trong `caption`, nhất là sản phẩm làm cùng CLB.
+4. Lưu và tải lại trang. Thư viện PAYT tự xuất hiện; tư liệu cũng hiển thị khi mở chi tiết dự án.
+
+Giữ video ngắn, nén trước khi thêm. Với video dài, có thể dùng link sản phẩm thật qua trường `url` của dự án thay vì đưa tệp lớn lên repo.
+
+Đã thêm video gốc `Paytbirrth.mp4` của người dùng thành `assets/payt/payt-birthday.mp4`. Poster và ảnh PAYT chưa được cung cấp. Ảnh QR là ảnh cũ từ repo, không phải poster CLB.
+
+## Xem qua máy chủ cục bộ (tùy chọn)
+
+Chạy trong thư mục này:
+
+```powershell
+python -m http.server 8765 --bind 127.0.0.1
+```
+
+Sau đó mở http://127.0.0.1:8765. Dừng bằng Ctrl+C.
+
+## Backend chat có sẵn
 
 This is a static personal site with an optional backend for AI chat.
 
